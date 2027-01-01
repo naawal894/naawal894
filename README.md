@@ -28,3 +28,9 @@
 | `06` | **[AirSpell](https://github.com/naawal894/AirSpell)** / **[mind-mate-ai](https://github.com/naawal894/mind-mate-ai)** | OpenCV, MediaPipe, Flutter, Dart | Real-time webcam fingertip stroke-to-text tracking in Python, paired with a cross-platform Flutter and Firebase mental health assistant. |
 
 <sub>Additional repositories: FixFlow campus maintenance API and client in NestJS, TypeORM, and React ([`Full-Stack-Web-Dev`](https://github.com/naawal894/Full-Stack-Web-Dev)), engine-free 2D platformer physics in C++ ([`Cpp-Mario-Core`](https://github.com/naawal894/Cpp-Mario-Core)), DSA record indexing ([`police-mgmt-dsa`](https://github.com/naawal894/police-mgmt-dsa)), C#/SQL hospital management ([`hospital-management-db`](https://github.com/naawal894/hospital-management-db)), and a multi-city OSPF/VLAN Packet Tracer network ([`InterCityTechOrganizationalNetwork`](https://github.com/naawal894/InterCityTechOrganizationalNetwork)).</sub>
+
+### Contributions & Telemetry
+
+<img alt="GitHub contribution activity, weekly commit trend, and top languages for naawal894." src="./assets/contributions.svg" width="100%">
+
+<sub>Generated from GitHub's GraphQL API via [`scripts/generate_stats.py`](./scripts/generate_stats.py) and refreshed every six hours by GitHub Actions.</sub>
