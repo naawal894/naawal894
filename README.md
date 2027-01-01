@@ -11,3 +11,7 @@
 - **Campus:** Joint Secretary & Director of Student Societies at Air University.
 
 <img alt="Three engineering layers: Low-Level and Kernel, Full-Stack Platforms, and Satellite and Vision." src="./assets/about.svg" width="100%">
+
+### Technical Stack
+
+<img alt="Technical stack grouped into six readable rows with icons." src="./assets/tech-stack.svg" width="100%">
