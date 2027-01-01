@@ -15,3 +15,11 @@
 ### Technical Stack
 
 <img alt="Technical stack grouped into six readable rows with icons." src="./assets/tech-stack.svg" width="100%">
+
+### Selected Work
+
+| No. | Repository | Stack | Implementation |
+| :--- | :--- | :--- | :--- |
+| `01` | **[msg-wrf-ir-forecast](https://github.com/naawal894/msg-wrf-ir-forecast)** | Python, WRF NetCDF, TypeScript | Connects Meteosat-9 IODC `IR10.8` brightness-temperature scans (`.nat`) to synthetic Kelvin forecast frames generated from `wrfout_d01` model output on a shared regional grid. |
+| `02` | **[AQMS-FSWD](https://github.com/naawal894/AQMS-FSWD)** | FastAPI, React, PostgreSQL, Redis, Docker | Air quality and smog platform covering 102 Pakistani cities across a 15-table PostgreSQL schema (12 Alembic migrations), four role-scoped portals, and WAQI/Hawanama/CAMS ingestion workers. |
+| `03` | **[aurora-7](https://github.com/naawal894/aurora-7)** | C, RISC-V, xv6 Kernel, QEMU | Extends MIT `xv6-riscv` with priority-aging scheduling, custom process control syscalls (`freeze`, `thaw`, `ship_snapshot`, `fb_present`), `virtio` mouse/keyboard input, and an in-kernel `ramfb` graphical process monitor. |
