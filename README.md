@@ -33,4 +33,5 @@
 
 <img alt="GitHub contribution activity, weekly commit trend, and top languages for naawal894." src="./assets/contributions.svg" width="100%">
 
-<sub>Generated from GitHub's GraphQL API via [`scripts/generate_stats.py`](./scripts/generate_stats.py) and refreshed every six hours by GitHub Actions.</sub>
+
+
